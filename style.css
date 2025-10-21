@@ -1,4 +1,4 @@
-@import url("../Documents/coding/codingawebsite/codingawebsite.css");
+@import url("../codingawebsite/codingawebsite.css");
 h1 {
 	color:beige;
   font-weight: 400;
@@ -341,4 +341,46 @@ footer {
 	background-color: #FF80C3;
 	color:beige; 
 	margin-top: 60px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color:#B5C46F;
+}
+
+ul li {
+  float: left;
+	width: 25%;
+	
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav{
+	position: fixed;
+	margin-top: 0;
+	width: 100%;
+	
+}
+header{
+	padding: 15%;
+	background-image: image()
 }
